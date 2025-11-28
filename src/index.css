@@ -1,0 +1,157 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f9fafb;
+    color: #333;
+}
+
+.navbar {
+    background: #2563eb;
+    color: white;
+    padding: 15px 30px;
+}
+
+.navbar h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+.form-section, .list-section {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#postForm input,
+#postForm textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+#postForm button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#postForm button:hover {
+    background: #1e40af;
+}
+
+.post-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.post-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.post-card h3 {
+    margin: 0 0 8px 0;
+    font-size: 16px;
+}
+
+.post-card p {
+    font-size: 14px;
+    margin: 0 0 12px 0;
+    color: #555;
+}
+
+.post-card button {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.post-card button:hover {
+    background: #b91c1c;
+}
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    color: #888;
+}
+
+.post-list {
+    list-style: none;
+    padding: 0;
+}
+
+.post-list li {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.post-list a {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+.post-list a:hover {
+    text-decoration: underline;
+}
+
+.post-detail {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #555;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    color: #111;
+}
+.delete-btn {
+    margin-left: 10px;
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #b91c1c;
+}
